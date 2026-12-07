@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primario">#3949AB</color>
+    <color name="primario_oscuro">#283593</color>
+    <color name="acento">#FFB300</color>
+    <color name="fondo">#F3F4F8</color>
+    <color name="texto">#212121</color>
+    <color name="texto_gris">#757575</color>
+    <color name="pendiente">#E53935</color>
+    <color name="completada">#43A047</color>
+    <color name="trabajo">#1E88E5</color>
+    <color name="casa">#43A047</color>
+    <color name="negocios">#FB8C00</color>
+</resources>

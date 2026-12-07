@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Mis Tareas</string>
+    <string-array name="tipos">
+        <item>Trabajo</item>
+        <item>Casa</item>
+        <item>Negocios</item>
+    </string-array>
+</resources>

@@ -1,0 +1,14 @@
+<resources>
+
+    <style name="Theme.TodoApp" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primario</item>
+        <item name="colorPrimaryVariant">@color/primario_oscuro</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">@color/acento</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="android:windowBackground">@color/primario</item>
+    </style>
+
+    <style name="Toolbar" parent="ThemeOverlay.MaterialComponents.Dark.ActionBar" />
+
+</resources>
